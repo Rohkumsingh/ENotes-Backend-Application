@@ -16,3 +16,6 @@
 
 # Uploads
 /enotes-backend/uploads/
+
+.env
+application-secret.yml
