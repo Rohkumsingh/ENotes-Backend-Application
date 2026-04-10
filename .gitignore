@@ -1,0 +1,18 @@
+﻿# Java
+/enotes-backend/target/
+/enotes-backend/.classpath
+/enotes-backend/.project
+/enotes-backend/.settings/
+
+# Node
+/enotes-frontend/node_modules/
+/enotes-frontend/dist/
+
+# Logs
+*.log
+
+# Env
+.env
+
+# Uploads
+/enotes-backend/uploads/
